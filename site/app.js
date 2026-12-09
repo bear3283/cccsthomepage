@@ -501,7 +501,10 @@
   Promise.all([fetch('/content.json').then(r => r.json()), fetch('/letters.json').then(r => r.json()).catch(() => [])]).then(([c, l]) => {
     C = c; LS = l;
     $('#app').innerHTML = hero() + ministry() + ccc() + calling() + letter() + vine() + support() + footer();
-    if (!C.vine) document.querySelector('#dock .dock-pill')?.remove(); // vine 없으면 기도제목 버튼 숨김
+    // 기도제목 폼(vine)이 없으면: 하단 '기도제목 남기기'는 간사님께 문자로 보내기
+    if (!C.vine) { const pill = document.querySelector('#dock .dock-pill'); if (pill && C.site.phone) { const a = document.createElement('a'); a.className = pill.className; a.href = `sms:${C.site.phone.replace(/[^0-9+]/g, '')}${/iP(hone|ad|od)/.test(navigator.userAgent) ? '&' : '?'}body=${encodeURIComponent(C.ui.prayBody || '')}`; a.setAttribute('aria-label', C.ui.vineBtn); a.innerHTML = pill.innerHTML; pill.replaceWith(a); } else pill?.remove(); }
+    // 하단 '후원하기'는 온라인 정기후원(CMS) 페이지로 바로 연결
+    { const m = document.querySelector('#dock .dock-main'); if (m && C.support?.online) { m.href = C.support.online; m.removeAttribute('data-jump'); m.target = '_blank'; m.rel = 'noopener'; } }
     $('#app').removeAttribute('aria-busy');
     C.nav = C.nav.filter(n => document.getElementById(n.id));
     $('#tabs').innerHTML = `<div class="tabs-in">${C.nav.map(n => `<a href="#${n.id}" data-jump="${n.id}" data-t="${n.id}">${esc(n.label)}</a>`).join('')}</div>`;

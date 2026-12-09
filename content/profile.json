@@ -8,8 +8,8 @@
     "url": "https://cccsthomepage.vercel.app",
     "photo": {
       "src": "img/portrait.jpg",
-      "width": 724,
-      "height": 760,
+      "width": 1200,
+      "height": 1300,
       "alt": "성은관 간사"
     },
     "phone": "010-4190-3283",
@@ -146,6 +146,15 @@
           "img/work/fasting-1.jpg"
         ],
         "videos": []
+      },
+      {
+        "t": "일본 교토 단기선교",
+        "d": "2027년 1월, 학생 10명과 함께 교토로 단기선교를 떠납니다. 서울지구의 첫 단기선교입니다.",
+        "detail": "<p>2027년 1월, 학생 10명과 함께 교토로 단기선교를 떠납니다. 서울지구의 첫 단기선교입니다.</p>",
+        "photos": [
+          "img/work/kyoto-1.jpg"
+        ],
+        "videos": []
       }
     ]
   },
@@ -228,6 +237,7 @@
     "makeLead": "아래 문장을 복사해 AI에게 붙여 넣어 보세요.",
     "makeCopy": "문장 복사",
     "copiedPrompt": "문장을 복사했어요",
-    "makeMore": "자세한 안내"
+    "makeMore": "자세한 안내",
+    "prayBody": "은관 간사님, 기도제목 나눕니다.\n\n"
   }
 }
