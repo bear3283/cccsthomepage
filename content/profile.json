@@ -1,0 +1,234 @@
+{
+  "site": {
+    "name": "성은관",
+    "role": "성은관 간사 · 한국대학생선교회(CCC) 서울지구 · 북지구 총무간사",
+    "tagline": "한 영혼이 제자로 세워지기까지 함께하는",
+    "desc": "CCC 서울지구 고려대 북팀 성은관 간사의 부르심, 캠퍼스 사역 소개, 기도편지와 후원 안내",
+    "share": "성은관 간사 · 한국대학생선교회(CCC) 서울지구 · 한 영혼이 제자로 세워지기까지 함께하는",
+    "url": "https://cccsthomepage.vercel.app",
+    "photo": {
+      "src": "img/portrait.jpg",
+      "width": 724,
+      "height": 760,
+      "alt": "성은관 간사"
+    },
+    "phone": "010-4190-3283",
+    "links": [
+      {
+        "type": "instagram",
+        "url": "https://www.instagram.com/mordecai_kwan/",
+        "label": "인스타그램"
+      }
+    ],
+    "maker": "고범수",
+    "makerUrl": "https://beomsukoh.com",
+    "repo": "https://github.com/GoBeromsu/ccc-staff-homepage"
+  },
+  "theme": {
+    "light": {
+      "primary": "#D9B36A",
+      "fill": "#8B5A1E",
+      "primaryHover": "#744A16",
+      "onPrimary": "#FFFFFF",
+      "tint": "#F6EEDC",
+      "accent": "#8B5A1E",
+      "highlight": "#F2DFA8"
+    },
+    "dark": {
+      "primary": "#D9B36A",
+      "primaryHover": "#E6C584",
+      "onPrimary": "#1E1915",
+      "tint": "#2B241B",
+      "accent": "#E2C283",
+      "highlight": "#F2DFA8",
+      "fill": "#D9B36A"
+    }
+  },
+  "calling": {
+    "lead": "처음 부르심 때문입니다.",
+    "title": "한 영혼이 제자로 세워지기까지",
+    "mottoLabel": "성은관 간사의 고백",
+    "motto": "“부족하고 연약하지만, 한 알의 밀알로 오늘도 이 길을 걷습니다.”",
+    "body": "<p>대학생의 영혼을 살리는 일, 이 시대에 분명히 필요한 일입니다.</p><p><b>01 하나님을 전한다</b><br>말씀과 삶을 통해 제가 누린 하나님을 전합니다</p><p><b>02 제자를 양육한다</b><br>무엇 하나 잊지 않으시는 하나님의 사랑으로 제자를 세웁니다</p><p><b>03 세상으로 파송한다</b><br>세상 가운데 하나님의 향기를 드러내는 영향력 있는 제자로 보냅니다</p><p>이것이 제가 받은 부르심입니다.</p>",
+    "verse": "“한 알의 밀이 땅에 떨어져 죽지 아니하면 한 알 그대로 있고 죽으면 많은 열매를 맺느니라”",
+    "verseRef": "요한복음 12:24",
+    "body2": "<p>이 부르심의 길을 함께 걸어 주실 분을 찾습니다. 기도로, 그리고 재정으로 동역해 주시기를 간곡히 부탁드립니다.</p>"
+  },
+  "ministry": {
+    "key": "SLM",
+    "name": "SLM",
+    "color": {
+      "base": "#D9B36A",
+      "ink": "#7A4F17",
+      "inkDark": "#D9B36A",
+      "onBase": "#2A2420"
+    },
+    "links": [],
+    "title": "캠퍼스 사역",
+    "lead": "SLM(Student-Led Movements)은 대학생을 중심으로 하는 한국CCC의 캠퍼스 복음화 운동입니다. 고려대학교 북팀에서 대학생들과 함께하고 있습니다.",
+    "note": "",
+    "worksTitle": "성은관 간사가 하는 사역",
+    "works": [
+      {
+        "t": "순모임",
+        "d": "매일 대학생들과 작은 모임(순)으로 만나 말씀을 함께 읽고, 삶을 나누고, 기도합니다.",
+        "detail": "<p>매일 대학생들과 작은 모임(순)으로 만나 말씀을 함께 읽고, 삶을 나누고, 기도합니다.</p>",
+        "photos": [
+          "img/work/soon-1.jpg",
+          "img/work/soon-2.jpg",
+          "img/work/soon-3.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "캠퍼스 채플",
+        "d": "매주 고려대 캠퍼스에서 CCC 학생들이 함께 모여 예배합니다.",
+        "detail": "<p>매주 고려대 캠퍼스에서 CCC 학생들이 함께 모여 예배합니다.</p>",
+        "photos": [
+          "img/work/chapel-1.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "연합채플",
+        "d": "매월 북지구 여러 캠퍼스의 CCC 학생들이 한자리에 모여 예배합니다.",
+        "detail": "<p>매월 북지구 여러 캠퍼스의 CCC 학생들이 한자리에 모여 예배합니다.</p>",
+        "photos": [
+          "img/work/union-1.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "북지구 총무간사",
+        "d": "서울지구의 행사와 일정, 행정을 맡아 여러 캠퍼스의 사역이 잘 이어지도록 섬깁니다.",
+        "detail": "<p>서울지구의 행사와 일정, 행정을 맡아 여러 캠퍼스의 사역이 잘 이어지도록 섬깁니다.</p>",
+        "photos": [
+          "img/work/staff-1.jpg",
+          "img/work/staff-2.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "AI로 만드는 등록 프로그램",
+        "d": "채플·수련회 등록과 멘토링 매칭 프로그램을 AI를 활용해 직접 기획하고 만들어 운영합니다.",
+        "detail": "<p>채플·수련회 등록과 멘토링 매칭 프로그램을 AI를 활용해 직접 기획하고 만들어 운영합니다.</p>",
+        "photos": [
+          "img/work/register-1.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "기도·찬양 앱",
+        "d": "개인 사역의 하나로, 기도와 찬양을 돕는 앱을 직접 만들고 있습니다.",
+        "detail": "<p>개인 사역의 하나로, 기도와 찬양을 돕는 앱을 직접 만들고 있습니다.</p>",
+        "photos": [
+          "img/work/apps-2.jpg",
+          "img/work/apps-1.jpg",
+          "img/work/apps-3.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "고3 초청채플 RE:CHILL",
+        "d": "수험을 마친 고3을 초청해 함께 예배하고, 대학 선배와 멘토링으로 이어 줍니다. 예배 준비와 등록 사이트를 맡았습니다.",
+        "detail": "<p>수험을 마친 고3을 초청해 함께 예배하고, 대학 선배와 멘토링으로 이어 줍니다. 예배 준비와 등록 사이트를 맡았습니다.</p>",
+        "photos": [
+          "img/work/rechill-1.jpg",
+          "img/work/rechill-2.jpg"
+        ],
+        "videos": []
+      },
+      {
+        "t": "금식수련회",
+        "d": "서울지구 금식수련회에서 진행팀으로 섬기며 학생들과 함께 금식하고 기도합니다.",
+        "detail": "<p>서울지구 금식수련회에서 진행팀으로 섬기며 학생들과 함께 금식하고 기도합니다.</p>",
+        "photos": [
+          "img/work/fasting-1.jpg"
+        ],
+        "videos": []
+      }
+    ]
+  },
+  "support": {
+    "title": "함께 기도와 재정으로 동역해 주세요",
+    "lead": "CCC 간사는 가족의 생활과 사역의 모든 재정을 후원으로 감당합니다. 후원이 채워져야 캠퍼스 사역을 이어갈 수 있습니다.",
+    "intro": "<p><b>지금 매월 100만원의 정기후원(CMS)이 더 필요합니다.</b> 기존 동역자님은 증액으로, 새로운 분은 기도와 재정으로 함께해 주시기를 부탁드립니다.</p>",
+    "regTitle": "정기후원 신청",
+    "regText": "<p><b>전화 신청</b></p><p>CCC 선교 후원회로 전화하셔서</p><p><b>간사번호 2466 성은관 간사</b> 후원을 원하신다고 말씀해 주세요.</p><p>번호 : 02-397-6300</p>",
+    "regPhone": "02-397-6300",
+    "online": "https://cs.kccc.org",
+    "onlineText": "온라인신청",
+    "lumpTitle": "일시후원",
+    "lumpText": "일시후원 계좌입니다.",
+    "bank": "우리은행 · 예금주 성은관",
+    "acct": "1002-852-056687",
+    "cmsTitle": "온라인 정기후원 (CMS) 신청",
+    "cms": "<p><a href=\"https://cs.kccc.org\" target=\"_blank\" rel=\"noopener\"><img class=\"qr\" src=\"img/brand/cms-qr.png\" alt=\"온라인 CMS 신청 QR코드 (cs.kccc.org)\" width=\"160\" height=\"160\"></a></p><p><b>01. 후원 정보 입력</b><br><a href=\"https://cs.kccc.org\" target=\"_blank\" rel=\"noopener\">cs.kccc.org</a>로 들어가셔서 본인 인증 후 계좌번호, 이체일, 후원금액을 입력해 주십시오.</p><p><b>02. 후원 간사 선택</b><br>간사명에서 <b>'성은관'</b>을 찾아 선택해 주십시오.</p><p><b>03. 후원 내역 안내</b><br>매월 후원 내역을 카카오톡 메시지로 안내받으실 수 있습니다.</p><p><b>04. 기부금 영수증 발급</b><br>CCC 후원금은 연말정산 시 세액공제를 위한 <b>기부금영수증을 발급</b>받으실 수 있습니다.</p><p>휴대폰 카메라로 QR코드를 비추면 신청 페이지로 바로 이동해요.</p>"
+  },
+  "letters": {
+    "lead": "사역 소식과 기도제목을 담은 기도편지를 올려 드립니다."
+  },
+  "nav": [
+    {
+      "id": "ministry",
+      "label": "사역 소개"
+    },
+    {
+      "id": "ccc",
+      "label": "CCC 소개"
+    },
+    {
+      "id": "calling",
+      "label": "부르심 나눔"
+    },
+    {
+      "id": "letter",
+      "label": "기도편지"
+    },
+    {
+      "id": "support",
+      "label": "후원하기"
+    }
+  ],
+  "eyebrow": {
+    "calling": "부르심 나눔",
+    "ministry": "캠퍼스 사역",
+    "letter": "기도편지 · 사역보고",
+    "support": "후원안내",
+    "ccc": "CCC 소개"
+  },
+  "pageTitle": {
+    "calling": "간사 10년차, 여전히 간사이고 싶은 이유",
+    "ministry": "SLM",
+    "letter": "동역자 여러분께 드리는 소식",
+    "support": "이렇게 동역하실 수 있어요",
+    "ccc": "한국대학생선교회 CCC"
+  },
+  "ui": {
+    "more": "자세히",
+    "less": "접기",
+    "letterNew": "최신",
+    "letterText": "기도편지 글로 읽기",
+    "vineBtn": "기도제목 남기기",
+    "cccBtn": "CCC 소개 보기",
+    "homeLabel": "CCC 홈페이지 바로가기",
+    "supCopy": "계좌번호 복사",
+    "supTel": "전화",
+    "supMail": "이메일",
+    "cccVision": "비전",
+    "contactLine": "사역에 대해 직접 듣고 싶은 분이 계시다면, 저에게 연락해주세요! 기쁜 소식을 들고 달려가겠습니다!",
+    "readOn": "이어 읽기",
+    "sms": "문자",
+    "smsBody": "은관 간사님, 사역 이야기를 직접 듣고 싶어요.",
+    "copiedLink": "링크를 복사했어요",
+    "copiedAcct": "계좌번호를 복사했어요",
+    "letterPast": "지난 기도편지",
+    "copiedPray": "기도제목을 복사했어요",
+    "makeTitle": "간사님 홈페이지도 만들 수 있어요",
+    "makeLead": "아래 문장을 복사해 AI에게 붙여 넣어 보세요.",
+    "makePrompt": "이 템플릿으로 내 CCC 간사 홈페이지를 만들어 줘.\n{repo}\nAGENTS.md 순서대로 하나씩 물어보고 배포까지 도와줘.",
+    "makeCopy": "문장 복사",
+    "copiedPrompt": "문장을 복사했어요",
+    "makeMore": "자세한 안내"
+  }
+}
