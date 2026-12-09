@@ -501,6 +501,7 @@
   Promise.all([fetch('/content.json').then(r => r.json()), fetch('/letters.json').then(r => r.json()).catch(() => [])]).then(([c, l]) => {
     C = c; LS = l;
     $('#app').innerHTML = hero() + ministry() + ccc() + calling() + letter() + vine() + support() + footer();
+    if (!C.vine) document.querySelector('#dock .dock-pill')?.remove(); // vine 없으면 기도제목 버튼 숨김
     $('#app').removeAttribute('aria-busy');
     C.nav = C.nav.filter(n => document.getElementById(n.id));
     $('#tabs').innerHTML = `<div class="tabs-in">${C.nav.map(n => `<a href="#${n.id}" data-jump="${n.id}" data-t="${n.id}">${esc(n.label)}</a>`).join('')}</div>`;
