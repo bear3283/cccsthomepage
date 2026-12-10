@@ -45,10 +45,13 @@
 
   const hero = () => `
   <section class="hero" id="top" aria-label="소개">
+    <div class="hero-pw">
     <figure class="hero-photo">
       ${pic('/' + C.site.photo.src, { ws: [640, 960, 1280], sizes: '(min-width:860px) 520px, 100vw', alt: C.site.photo.alt, eager: true, w: C.site.photo.width, h: C.site.photo.height })}
       ${C.ministry ? `<figcaption>${C.ministry.logo ? fixed(C.ministry.logo, 14, C.ministry.name) : `<b>${esc(C.ministry.name)}</b>`}</figcaption>` : ''}
     </figure>
+    ${C.site.photo.caption ? `<p class="hero-cap">${esc(C.site.photo.caption)}</p>` : ''}
+    </div>
     <div class="hero-text">
       <p class="hero-role">${esc(C.site.role)}</p>
       <h1 class="hero-name">${esc(C.site.name)}</h1>

@@ -678,5 +678,9 @@ p,li,dd,figcaption,.sec-lead,.prose p,.make-l{text-wrap:pretty}
 @media (min-width:860px) and (prefers-color-scheme:dark){:root:not([data-mode=light]) .ccc-hero .logo-title img{filter:brightness(0) invert(1)}}
 
 /* ---- 휴대폰 첫 화면: 세로 사진이 더 보이도록 폭을 줄이고 4:5 (성은관 간사님 요청) ---- */
-@media (max-width:859px){.hero-photo{aspect-ratio:4/5;width:84%;justify-self:center}.hero-photo img{object-position:50% 35%}}
+@media (max-width:859px){.hero-photo{aspect-ratio:4/5}.hero-pw{width:84%;justify-self:center}.hero-photo img{object-position:50% 35%}}
+/* 사진 아래 가족 이름 */
+.hero-pw{display:grid;gap:12px;min-width:0}
+@media (min-width:860px){.hero-pw{order:2}.hero-pw .hero-photo{order:0}}
+.hero-cap{margin:0;text-align:center;font-size:14px;line-height:1.5;color:var(--soft)}
 .more-link-ext{margin-top:0;border-top:0}
