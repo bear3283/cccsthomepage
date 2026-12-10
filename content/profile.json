@@ -238,6 +238,8 @@
     "makeCopy": "문장 복사",
     "copiedPrompt": "문장을 복사했어요",
     "makeMore": "자세한 안내",
-    "prayBody": "은관 간사님, 기도제목 나눕니다.\n\n"
+    "prayBody": "은관 간사님, 기도제목 나눕니다.\n\n",
+    "cccSiteUrl": "https://www.kccc.org/",
+    "cccSiteText": "한국CCC 홈페이지 가기"
   }
 }

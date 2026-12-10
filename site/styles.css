@@ -676,3 +676,7 @@ p,li,dd,figcaption,.sec-lead,.prose p,.make-l{text-wrap:pretty}
   .foot .wrap{width:min(760px,100% - 2*var(--pad))}
 }
 @media (min-width:860px) and (prefers-color-scheme:dark){:root:not([data-mode=light]) .ccc-hero .logo-title img{filter:brightness(0) invert(1)}}
+
+/* ---- 휴대폰 첫 화면: 세로 사진이 더 보이도록 폭을 줄이고 4:5 (성은관 간사님 요청) ---- */
+@media (max-width:859px){.hero-photo{aspect-ratio:4/5;width:84%;justify-self:center}.hero-photo img{object-position:50% 35%}}
+.more-link-ext{margin-top:0;border-top:0}

@@ -100,6 +100,7 @@
       <h4 class="h4 reveal">${esc(c.statsTitle)}</h4>
       <dl class="figures reveal">${c.stats.map(s => `<div><dt>${esc(s.k)}</dt><dd>${esc(s.n)}</dd></div>`).join('')}</dl>
       <button type="button" class="more-link reveal" data-sheet="ccc" aria-haspopup="dialog"><span>${esc(C.ui.cccBtn)}</span>${ic('chev')}</button>
+      ${C.ui.cccSiteUrl ? `<a class="more-link more-link-ext reveal" href="${esc(C.ui.cccSiteUrl)}" ${ext}><span>${esc(C.ui.cccSiteText)}</span>${ic('out', 'i sm')}</a>` : ''}
     </div>
   </section>`; };
 
